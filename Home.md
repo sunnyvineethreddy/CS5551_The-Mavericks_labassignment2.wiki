@@ -14,6 +14,8 @@
 
 > [GitHub](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2)
 
+> Contributors: Venkata Bhavesh Polareddy, Vineeth Reddy Kottam
+
 ### Task-1 : - Login and Register pages
 
 **a.Registering a user:**
