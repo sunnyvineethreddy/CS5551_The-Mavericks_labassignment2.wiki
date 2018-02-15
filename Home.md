@@ -18,59 +18,90 @@
 
 **a.Registering a user:**
 
+code snippet:
 `function store() {
             var name = document.getElementById('name');
             var pw = document.getElementById('pw');
             localStorage.setItem('name', name.value);
             localStorage.setItem('pw', pw.value);
         }`
-   screenshot:
+ screenshot:
+Register Page with username and password fields.
+
 ![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Register%20Page.PNG)
 
 ![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Registered%20user.PNG)
 
-> Hello World Application
+**b.Login Page:**
 
-![HelloWorldApplication](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/helloworld.png)
+code snippet:
+`if(userName.value !== storedName || userPw.value !== storedPw) {
+                $('.err_login').removeClass("hide");
+            }
+            else {
+               // $(".g-signin2").css("display","none");
+               // $(".mypage").css("display","none")
+                $(".data").css("display","block");
+            }`
+Screen shot:
 
-> Main menu of android Virtual Drive
+--On entering invalid credentials we get alert that credentials are wrong.
 
-![main menu](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/mainmenu.png)
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Invalid%20Login.PNG)
 
-### Task-2: Create Repository for Lab Assignment 1
+-- On entering correct credentials we redirect to home page.
 
-> Created Repository Using Team Name ( Mavericks) and Lab assignment ( Assignment-1)
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Success%20Login.PNG)
 
-![repository](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/Repository%20creation.png)
+2. Home Page:
 
->Source and Documentation Folders in Github
-
-![source and documentation folders](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/sourceanddoc.png)
-
-
-### Task-3:- Creating Issues On and Finding Analytic Graph
-
-> Issues on Boards
-
-![issues](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/No%20of%20issues.png)
-
-> BurnDown Graph of Milestones
-
-![burndown](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/burdown.png) 
-
-> Contribution graph
-
-![contribution graph](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/contributionchart.png)
+Snippet:
 
 
-## Task-4 :- UML Class Diagram for Bank ATM system
+Screen shot:
 
-![classdigram](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/atm.PNG)
+-- A mashup home page which show details of a person on entering his name.
+
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Home%20Page.PNG)
+
+-- Here we are able to show details of the person.
+
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/showdetails.PNG)
+
+-- We also got image of the person whose name is searched.
+
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/showpictures.PNG)
 
 
-## References : -
+3. Contact Page :
 
-[1]. https://google-developer-training.gitbooks.io/android-developer-fundamentals-course-practicals/content/en/Unit%201/11_p_hello_world.html
+Snippet:
 
-[2]. https://d2slcw3kip6qmk.cloudfront.net/marketing/pages/chart/class-diagram-for-ATM-system-UML/Class-Diagram-ATM-system-750x660.png
+
+Screen shot:
+
+We are displaying all the team members details.
+
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/ContactInfo.PNG)
+
+4. Project Info:
+
+Snippet:
+
+
+Screen shot:
+
+Here we mentioned all the details regarding our project.
+
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Project%20Info.PNG)
+
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Project%20Info.PNG)
+
+
+
+
+
+
+
+
 
