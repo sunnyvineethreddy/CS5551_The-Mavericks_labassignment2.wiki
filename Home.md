@@ -14,15 +14,20 @@
 
 > [GitHub](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2)
 
-### Task-1 : - HELLO WORLD using ANDROID STUDIO
+### Task-1 : - Login and Register pages
 
-> Hello World Code Snippet
+**a.Registering a user:**
 
-![codesnippet](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/codesnippet.png)
+`function store() {
+            var name = document.getElementById('name');
+            var pw = document.getElementById('pw');
+            localStorage.setItem('name', name.value);
+            localStorage.setItem('pw', pw.value);
+        }`
+   screenshot:
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Register%20Page.PNG)
 
-> Available virtual Drives
-
-![virtualdrives](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment1/blob/master/Documentation/virtual_device.png)
+![](https://github.com/sunnyvineethreddy/CS5551_The-Mavericks_labassignment2/blob/master/Documentation/Registered%20user.PNG)
 
 > Hello World Application
 
