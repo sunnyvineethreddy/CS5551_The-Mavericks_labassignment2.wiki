@@ -109,11 +109,9 @@ Snippet:
             <div class="item active">
                 <img src="heatmap.jpg" alt="heatMap" style="width:100%;">
             </div>
-
             <div class="item">
                 <img src="location.jpg" alt="Chicago" style="width:100%;">
             </div>
-
             <div class="item">
                 <img src="arperson.png" alt="New york" style="width:100%;">
             </div>
